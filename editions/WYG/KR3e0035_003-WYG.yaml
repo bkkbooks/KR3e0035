@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR3e0035/WYG/v1/juan/3
+seq: 3
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 後序文禮不才蒙賢太守招致求醫㑹新安王大監論及背證文禮厯舉諸家治法因投其機遂令編類校正集成一書名曰衛濟寳書後之覽者毋誚愚為僭可也徐文禮識
+  hash: sha256:866460d9418253550fad9b311abdbbd6ebb55bcca4d2dc8107519a660558fdab
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR3e0035_WYG_003-1a, image: WYG0741/WYG0741-0833a.png}
+metadata:
+  title: 衛濟寶書
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 23:05:13.448264'
+  juan_title: 後序
+  source:
+    repository: kanripo
+    path: KR3e0035/KR3e0035_003.txt
+hash: sha256:0d685a539487298a2d1570f9caedebc2e153af9fe32b4d24ef93fffe648b2b22
