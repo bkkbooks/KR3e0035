@@ -27,23 +27,53 @@ assets:
   - {seq: 2, role: markers, filename: assets/KR3e0035_002-WYG.markers.yaml, hash: 'sha256:20f60f2959f085b234a3ede564d24ef41b22114f4b5acde9965339b1c79f9755'}
   - {seq: 3, role: markers, filename: assets/KR3e0035_003-WYG.markers.yaml, hash: 'sha256:ed9051511854d411b0b9e8d01f00ee77cf86c791df0b26769d7638ea165450ba'}
 table_of_contents:
-- ref: {seq: 0, marker_id: KR3e0035_WYG_000-1a, span: [body, 0, 414]}
+- ref:
+    seq: 0
+    marker_id: KR3e0035_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 414
   label: 提要
   type: section
   level: 1
-- ref: {seq: 0, marker_id: KR3e0035_WYG_000-3a, span: [body, 414, 1002]}
+- ref:
+    seq: 0
+    marker_id: KR3e0035_WYG_000-3a
+    span:
+    - body
+    - 414
+    - 1002
   label: 原序
   type: section
   level: 1
-- ref: {seq: 1, marker_id: KR3e0035_WYG_001-1a, span: [body, 0, 3959]}
+- ref:
+    seq: 1
+    marker_id: KR3e0035_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 3959
   label: 卷上
   type: section
   level: 1
-- ref: {seq: 2, marker_id: KR3e0035_WYG_002-1a, span: [body, 0, 4394]}
+- ref:
+    seq: 2
+    marker_id: KR3e0035_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 4394
   label: 卷下
   type: section
   level: 1
-- ref: {seq: 3, marker_id: KR3e0035_WYG_003-1a, span: [body, 0, 67]}
+- ref:
+    seq: 3
+    marker_id: KR3e0035_WYG_003-1a
+    span:
+    - body
+    - 0
+    - 67
   label: 後序
   type: section
   level: 1

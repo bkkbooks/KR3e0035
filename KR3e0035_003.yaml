@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 後序文禮不才蒙賢太守招致求醫㑹新安王大監論及背證文禮厯舉諸家治法因投其機遂令編類校正集成一書名曰衛濟寳書後之覽者毋誚愚為僭可也徐文禮識
-  hash: sha256:866460d9418253550fad9b311abdbbd6ebb55bcca4d2dc8107519a660558fdab
+  text: 後序文禮不才蒙賢太守招致求醫會新安王大監論及背證文禮厯舉諸家治法因投其機遂令編類校正集成一書名曰衛濟寶書後之覽者毋誚愚為僭可也徐文禮識
+  hash: sha256:6f83315182ae9bbcf273c016a06a3facf3d86e6eee801335ffc6582f7fdaefe5
   markers:
   - {type: page-break, offset: 0, content: '', id: KR3e0035_WYG_003-1a, image: WYG0741/WYG0741-0833a.png}
 metadata:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR3e0035/KR3e0035_003.txt
-hash: sha256:ca07f483b88596e58e6783e69435b705bfae4aca1a7e1accfc61df3d0acc930f
+hash: sha256:944b00d434e89bff6645d2fb8ca393740d2b791b65c8000a8d51133b1678eabf
